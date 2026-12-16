@@ -3,11 +3,106 @@
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
 <title>Santa 2026 — best programs</title>
 <style>
-/* Only Han glyphs use a Kai face. Latin, digits and punctuation keep their original fonts. */
+/* Only Han uses MiSans. The original font stacks handle digits, English and punctuation.
+   Use Xiaomi's unmodified web font slices for the interface characters.
+   https://cdn-font.hyperos.mi.com/font/css?family=MiSans_VF:VF:Chinese_Simplify&display=swap */
 @font-face{
- font-family:DashboardKai;
- src:local("KaiTi"),local("楷体"),local("KaiTi_GB2312"),local("Kaiti SC"),local("STKaiti"),local("华文楷体"),local("BiauKai"),local("DFKai-SB"),local("AR PL UKai CN");
- unicode-range:U+3400-4DBF,U+4E00-9FFF,U+F900-FAFF,U+20000-2FA1F;
+ font-family:DashboardMiSans;
+ font-weight:1 999;
+ font-display:swap;
+ src:local("MiSans VF"),local("MiSans Variable"),local("MiSans Regular"),local("MiSans"),url("https://cdn-file.hyperos.mi.com/mi-font-service/misans_vf/VF/cs.2f934f6a30be65c8.0.woff2") format("woff2");
+ unicode-range:U+4E00,U+4E0A,U+4E0B,U+4E0D,U+4E2A,U+4E2D,U+4EBA,U+4ECE,U+4EE5,U+4F5C,U+5168,U+5173,U+51FA,U+5206,U+5230,U+524D,U+52A0,U+53EF,U+5BF9,U+5C06,U+5DF2,U+5F53,U+6210,U+6216,U+6587,U+65B0,U+6700,U+6709,U+672C,U+6765,U+679C,U+6CA1,U+6CD5,U+70B9,U+7528,U+7684,U+770B,U+884C,U+8981,U+8FDB,U+90E8,U+91CD,U+95F4;
+}
+@font-face{
+ font-family:DashboardMiSans;
+ font-weight:1 999;
+ font-display:swap;
+ src:local("MiSans VF"),local("MiSans Variable"),local("MiSans Regular"),local("MiSans"),url("https://cdn-file.hyperos.mi.com/mi-font-service/misans_vf/VF/cs.cff9af74f3741baf.1.woff2") format("woff2");
+ unicode-range:U+4EFB,U+5019,U+5165,U+5185,U+52A1,U+53D6,U+53D7,U+53D8,U+53E3,U+57FA,U+5B8C,U+5BFC,U+5C11,U+5E73,U+5EFA,U+603B,U+6307,U+6570,U+683C,U+6B21,U+6B65,U+6BCF,U+6BD4,U+76EE,U+7ED3,U+81F3,U+8868,U+89E3,U+8A00,U+8BA1,U+8BA4,U+8D70,U+8FBE,U+8FD0,U+961F,U+9886,U+9898;
+}
+@font-face{
+ font-family:DashboardMiSans;
+ font-weight:1 999;
+ font-display:swap;
+ src:local("MiSans VF"),local("MiSans Variable"),local("MiSans Regular"),local("MiSans"),url("https://cdn-file.hyperos.mi.com/mi-font-service/misans_vf/VF/cs.0a2bcde63f0ee024.2.woff2") format("woff2");
+ unicode-range:U+4EE4,U+51C6,U+51FB,U+5217,U+52BF,U+5355,U+5386,U+53F2,U+53F7,U+5668,U+56E2,U+590D,U+5931,U+59CB,U+5B58,U+6001,U+6574,U+672A,U+67E5,U+6807,U+6EE1,U+7B97,U+7D27,U+8282,U+8BED,U+8BF7,U+8C03,U+8D23,U+9009,U+9664,U+9700,U+9996;
+}
+@font-face{
+ font-family:DashboardMiSans;
+ font-weight:1 999;
+ font-display:swap;
+ src:local("MiSans VF"),local("MiSans Variable"),local("MiSans Regular"),local("MiSans"),url("https://cdn-file.hyperos.mi.com/mi-font-service/misans_vf/VF/cs.b9dd9990c4e70f2d.3.woff2") format("woff2");
+ unicode-range:U+503C,U+521D,U+534F,U+56F4,U+5BC6,U+5F85,U+6392,U+6E90,U+72B6,U+7701,U+7F51,U+7F6E,U+8303,U+83B7,U+8BD5,U+8D1F,U+914D,U+964D,U+9650;
+}
+@font-face{
+ font-family:DashboardMiSans;
+ font-weight:1 999;
+ font-display:swap;
+ src:local("MiSans VF"),local("MiSans Variable"),local("MiSans Regular"),local("MiSans"),url("https://cdn-file.hyperos.mi.com/mi-font-service/misans_vf/VF/cs.77ad5100083db1de.4.woff2") format("woff2");
+ unicode-range:U+51CF,U+5347,U+5747,U+5E8F,U+6362,U+677F,U+6838,U+7248,U+8D25,U+8F93,U+987A;
+}
+@font-face{
+ font-family:DashboardMiSans;
+ font-weight:1 999;
+ font-display:swap;
+ src:local("MiSans VF"),local("MiSans Variable"),local("MiSans Regular"),local("MiSans"),url("https://cdn-file.hyperos.mi.com/mi-font-service/misans_vf/VF/cs.420808337216d98a.5.woff2") format("woff2");
+ unicode-range:U+5E93,U+66FF,U+79C1,U+7EFF;
+}
+@font-face{
+ font-family:DashboardMiSans;
+ font-weight:1 999;
+ font-display:swap;
+ src:local("MiSans VF"),local("MiSans Variable"),local("MiSans Regular"),local("MiSans"),url("https://cdn-file.hyperos.mi.com/mi-font-service/misans_vf/VF/cs.1dbe1c54c0ad524b.6.woff2") format("woff2");
+ unicode-range:U+4E58,U+95ED,U+963B;
+}
+@font-face{
+ font-family:DashboardMiSans;
+ font-weight:1 999;
+ font-display:swap;
+ src:local("MiSans VF"),local("MiSans Variable"),local("MiSans Regular"),local("MiSans"),url("https://cdn-file.hyperos.mi.com/mi-font-service/misans_vf/VF/cs.ed58b14505caca5a.7.woff2") format("woff2");
+ unicode-range:U+5CF0,U+7EE9,U+9501;
+}
+@font-face{
+ font-family:DashboardMiSans;
+ font-weight:1 999;
+ font-display:swap;
+ src:local("MiSans VF"),local("MiSans Variable"),local("MiSans Regular"),local("MiSans"),url("https://cdn-file.hyperos.mi.com/mi-font-service/misans_vf/VF/cs.0c0c93c6a76b948c.8.woff2") format("woff2");
+ unicode-range:U+4F73,U+5BC4,U+5C1D;
+}
+@font-face{
+ font-family:DashboardMiSans;
+ font-weight:1 999;
+ font-display:swap;
+ src:local("MiSans VF"),local("MiSans Variable"),local("MiSans Regular"),local("MiSans"),url("https://cdn-file.hyperos.mi.com/mi-font-service/misans_vf/VF/cs.6f2593f221c73e6a.9.woff2") format("woff2");
+ unicode-range:U+4ED3,U+5339;
+}
+@font-face{
+ font-family:DashboardMiSans;
+ font-weight:1 999;
+ font-display:swap;
+ src:local("MiSans VF"),local("MiSans Variable"),local("MiSans Regular"),local("MiSans"),url("https://cdn-file.hyperos.mi.com/mi-font-service/misans_vf/VF/cs.6ac14e3b704c950f.10.woff2") format("woff2");
+ unicode-range:U+9AA4;
+}
+@font-face{
+ font-family:DashboardMiSans;
+ font-weight:1 999;
+ font-display:swap;
+ src:local("MiSans VF"),local("MiSans Variable"),local("MiSans Regular"),local("MiSans"),url("https://cdn-file.hyperos.mi.com/mi-font-service/misans_vf/VF/cs.af8da91ea228d8ab.11.woff2") format("woff2");
+ unicode-range:U+51D1;
+}
+@font-face{
+ font-family:DashboardMiSans;
+ font-weight:1 999;
+ font-display:swap;
+ src:local("MiSans VF"),local("MiSans Variable"),local("MiSans Regular"),local("MiSans"),url("https://cdn-file.hyperos.mi.com/mi-font-service/misans_vf/VF/cs.141da5f0dc12316c.12.woff2") format("woff2");
+ unicode-range:U+94A5;
+}
+@font-face{
+ font-family:DashboardMiSans;
+ font-weight:1 999;
+ font-display:swap;
+ src:local("MiSans VF"),local("MiSans Variable"),local("MiSans Regular"),local("MiSans"),url("https://cdn-file.hyperos.mi.com/mi-font-service/misans_vf/VF/cs.e84f7cf1ae448570.17.woff2") format("woff2");
+ unicode-range:U+7B5B;
 }
 .language{display:inline-flex;align-items:center;gap:2px;border:1px solid #e2e2df;border-radius:8px;background:#f1f1ef;padding:2px}
 .language button{font-size:13px;border:none;background:none;padding:5px 10px;line-height:18px;min-width:46px;border-radius:6px}
@@ -16,10 +111,10 @@
 header .row{gap:18px}
 .summary>section:first-child{display:flex;flex-direction:column;justify-content:center}
 
-*{box-sizing:border-box}body{font:14px DashboardKai,system-ui,-apple-system,"Segoe UI",sans-serif;color:#0b0b0b;background:#f9f9f8;margin:20px 32px 32px;font-variant-numeric:tabular-nums}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,2vw,32px);line-height:1.2;letter-spacing:-.65px}a{color:#235890;text-underline-offset:3px}small,footer{color:#716f69;font-size:12px}.row,.group,header,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:16px}header a{font-size:13px;text-decoration:none}.summary,.two{display:grid;grid-template-columns:1fr 1fr;gap:2px}.panel,.summary>section{border:1px solid #e8e8e6;border-radius:11px;background:#fff}.summary>section{padding:12px 24px;height:140px}.label{font-size:12px;color:#52514e;margin-bottom:5px}.total{font-size:48px;font-weight:600;line-height:1.1;letter-spacing:-1px;margin-bottom:5px}.panel{padding:16px;margin:22px 0 10px}.right{margin-left:auto}svg{display:block;width:100%;overflow:visible}button,select,input{font:13px DashboardKai,Arial,sans-serif;padding:6px 10px;color:#191918;background:#fafaf9;border:1px solid #e2e2df;border-radius:7px}select,button{cursor:pointer}button:hover,select:hover,input:focus{border-color:#91b7df}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #2069b7;outline-offset:1px}button.on{color:#fff;background:#18843d;border-color:#18843d}.group{display:inline-flex;gap:2px;background:#f8f8f7;border:1px solid #e7e7e5;border-radius:8px;padding:2px}.group button{border:0;background:transparent;padding:5px 15px;border-radius:6px}.group button.on{background:white;box-shadow:0 1px 4px #0002;color:#0b0b0b;font-weight:600}nav{margin-bottom:13px}nav input{width:147px}.compare{font-size:13px}.compare select{padding:5px 8px}#grid{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:2px}
-.cell{position:relative;background:var(--bg);color:var(--fg);border:0;padding:3px 0;aspect-ratio:1/1;min-height:70px;border-radius:4px;display:flex;align-items:center;justify-content:center;flex-direction:column;font:20px/1.23 DashboardKai,system-ui,-apple-system,"Segoe UI",sans-serif}.cell span{opacity:.82}.cell small{font:12px/1.2 DashboardKai,system-ui,-apple-system,"Segoe UI",sans-serif;color:inherit;margin:2px 0;opacity:.92}.cell b{font-weight:600}.cell:hover,.cell:focus-visible{outline:2px solid black;outline-offset:-2px;z-index:1}.cell i{position:absolute;top:3px;left:3px;border:1px solid white;border-radius:50%;font:600 13px/18px Arial;width:20px;height:20px;color:white;background:#188a41}.cell i.warn{background:#c05423;left:auto;right:3px}
-#hint,dialog{background:white;border:1px solid #dededb;box-shadow:0 10px 40px #0002;border-radius:17px;color:#101010;padding:19px 22px;width:min(840px,96vw);max-height:94vh;overflow:auto}#hint{position:fixed;pointer-events:none;z-index:10;overflow:hidden}h2{font-size:21px;letter-spacing:-.4px}h3{font-size:15px;color:#85837c;text-transform:uppercase;margin:12px 0 6px}.two{gap:23px;grid-template-columns:1fr 1fr}.two>div{min-width:0}.scroll,#list{overflow:auto}.scroll{max-height:270px}.short{max-height:138px}table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap;font-size:13px}td,th{border-bottom:1px solid #e6e5e2;padding:5px 7px}th{color:#797872;background:#fff;text-transform:uppercase;font-size:11px;position:sticky;top:0}td:not(:first-child),th:not(:first-child){text-align:right}tr.best{font-weight:650}tr:hover{background:#eff6fd}td button{background:transparent;padding:0;border:0;color:#20588a;font-weight:600}#list td{padding:9px}#list tr{cursor:pointer}dialog{width:min(920px,96vw)}dialog::backdrop{background:#14244540}.note{padding:9px;background:#f5f6f8;font-size:13px;border-radius:6px;overflow-wrap:anywhere;margin:10px 0}.chips{display:flex;gap:5px;flex-wrap:wrap}.chips span{font:12px Consolas,monospace;background:#edf4fc;color:#183552;border-radius:4px;padding:4px 6px}.hit{background:#eaf7ed;color:#145f30}.mono{font:13px DashboardKai,Consolas,monospace}.bar{display:flex;height:9px;overflow:hidden;border-radius:3px;gap:1px;margin:6px 0}.metrics{font-size:12px;color:#52514e}.empty{padding:50px;text-align:center;color:#676660}footer{display:flex;flex-wrap:wrap;gap:8px}.lock{width:min(480px,100%);margin:15vh auto;padding:30px}.lock p{margin:16px 0;line-height:1.6}.lock input{flex:1;min-width:100px}.lock button{background:#236fc2;color:white}.lock #error{color:#a03720;margin:8px 0 0}.dense #grid{grid-template-columns:repeat(40,1fr)}.dense .cell{min-height:15px;height:max(16px,calc((100vh - 263px)/25));font-size:12px;aspect-ratio:auto}.dense .cell small,.dense .cell span{display:none}.dense .cell i{width:5px;height:5px;font-size:0;left:1px;top:1px}.dense .cell i.warn{left:auto;right:1px}.dense .total{font-size:28px;margin:0}.dense .summary>section{height:90px;padding:7px 15px}.dense .summary .label{margin-bottom:0}.dense .summary svg{height:57px}.dense header{margin-bottom:7px}.dense .panel{padding:7px;margin:8px 0}.dense nav{margin:0 0 7px}
+*{box-sizing:border-box}body{font:14px DashboardMiSans,system-ui,-apple-system,"Segoe UI",sans-serif;color:#0b0b0b;background:#f9f9f8;margin:20px 32px 32px;font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,2vw,32px);line-height:1.2;letter-spacing:-.65px}a{color:#235890;text-underline-offset:3px}small,footer{color:#716f69;font-size:12px}.row,.group,header,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:16px}header a{font-size:13px;text-decoration:none}.summary,.two{display:grid;grid-template-columns:1fr 1fr;gap:2px}.panel,.summary>section{border:1px solid #e8e8e6;border-radius:11px;background:#fff}.summary>section{padding:12px 24px;height:140px}.label{font-size:12px;color:#52514e;margin-bottom:5px}.total{font-size:48px;font-weight:600;line-height:1.1;letter-spacing:-1px;margin-bottom:5px}.panel{padding:16px;margin:22px 0 10px}.right{margin-left:auto}svg{display:block;width:100%;overflow:visible}button,select,input{font:13px DashboardMiSans,Arial,sans-serif;padding:6px 10px;color:#191918;background:#fafaf9;border:1px solid #e2e2df;border-radius:7px}select,button{cursor:pointer}button:hover,select:hover,input:focus{border-color:#91b7df}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #2069b7;outline-offset:1px}button.on{color:#fff;background:#18843d;border-color:#18843d}.group{display:inline-flex;gap:2px;background:#f8f8f7;border:1px solid #e7e7e5;border-radius:8px;padding:2px}.group button{border:0;background:transparent;padding:5px 15px;border-radius:6px}.group button.on{background:white;box-shadow:0 1px 4px #0002;color:#0b0b0b;font-weight:600}nav{margin-bottom:13px}nav input{width:147px}.compare{font-size:13px}.compare select{padding:5px 8px}#grid{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:2px}
+.cell{position:relative;background:var(--bg);color:var(--fg);border:0;padding:3px 0;aspect-ratio:1/1;min-height:70px;border-radius:4px;display:flex;align-items:center;justify-content:center;flex-direction:column;font:20px/1.23 DashboardMiSans,system-ui,-apple-system,"Segoe UI",sans-serif}.cell span{opacity:.82}.cell small{font:12px/1.2 DashboardMiSans,system-ui,-apple-system,"Segoe UI",sans-serif;color:inherit;margin:2px 0;opacity:.92}.cell b{font-weight:600}.cell:hover,.cell:focus-visible{outline:2px solid black;outline-offset:-2px;z-index:1}.cell small:lang(zh){display:inline-flex;align-items:center;gap:4px}.cell small svg{width:1em;height:1em}.cell i{position:absolute;top:3px;left:3px;border:1px solid white;border-radius:50%;font:600 13px/18px Arial;width:20px;height:20px;color:white;background:#188a41}.cell i.warn{background:#c05423;left:auto;right:3px}
+#hint,dialog{background:white;border:1px solid #dededb;box-shadow:0 10px 40px #0002;border-radius:17px;color:#101010;padding:19px 22px;width:min(840px,96vw);max-height:94vh;overflow:auto}#hint{position:fixed;pointer-events:none;z-index:10;overflow:hidden}h2{font-size:21px;letter-spacing:-.4px}h3{font-size:15px;color:#85837c;text-transform:uppercase;margin:12px 0 6px}.two{gap:23px;grid-template-columns:1fr 1fr}.two>div{min-width:0}.scroll,#list{overflow:auto}.scroll{max-height:270px}.short{max-height:138px}table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap;font-size:13px}td,th{border-bottom:1px solid #e6e5e2;padding:5px 7px}th{color:#797872;background:#fff;text-transform:uppercase;font-size:11px;position:sticky;top:0}td:not(:first-child),th:not(:first-child){text-align:right}tr.best{font-weight:650}tr:hover{background:#eff6fd}td button{background:transparent;padding:0;border:0;color:#20588a;font-weight:600}#list td{padding:9px}#list tr{cursor:pointer}dialog{width:min(920px,96vw)}dialog::backdrop{background:#14244540}.note{padding:9px;background:#f5f6f8;font-size:13px;border-radius:6px;overflow-wrap:anywhere;margin:10px 0}.chips{display:flex;gap:5px;flex-wrap:wrap}.chips span{font:12px Consolas,monospace;background:#edf4fc;color:#183552;border-radius:4px;padding:4px 6px}.hit{background:#eaf7ed;color:#145f30}.mono{font:13px DashboardMiSans,Consolas,monospace}.bar{display:flex;height:9px;overflow:hidden;border-radius:3px;gap:1px;margin:6px 0}.metrics{font-size:12px;color:#52514e}.empty{padding:50px;text-align:center;color:#676660}footer{display:flex;flex-wrap:wrap;gap:8px}.lock{width:min(480px,100%);margin:15vh auto;padding:30px}.lock p{margin:16px 0;line-height:1.6}.lock input{flex:1;min-width:100px}.lock button{background:#236fc2;color:white}.lock #error{color:#a03720;margin:8px 0 0}.dense #grid{grid-template-columns:repeat(40,1fr)}.dense .cell{min-height:15px;height:max(16px,calc((100vh - 263px)/25));font-size:12px;aspect-ratio:auto}.dense .cell small,.dense .cell span{display:none}.dense .cell i{width:5px;height:5px;font-size:0;left:1px;top:1px}.dense .cell i.warn{left:auto;right:1px}.dense .total{font-size:28px;margin:0}.dense .summary>section{height:90px;padding:7px 15px}.dense .summary .label{margin-bottom:0}.dense .summary svg{height:57px}.dense header{margin-bottom:7px}.dense .panel{padding:7px;margin:8px 0}.dense nav{margin:0 0 7px}
 [hidden]{display:none!important}
 @media(min-width:1750px){#grid{grid-template-columns:repeat(20,1fr)}}
 @media(max-width:1320px){#grid{grid-template-columns:repeat(14,1fr)}.cell{font-size:18px}.cell i{width:15px;height:15px;font-size:11px;line-height:13px}}
@@ -45,23 +140,23 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,2vw,32px);line-height:1.2;letter-spa
 <div class="group" id="mode"><button data-m="score" class="on" data-zh="步数">Score</button><button data-m="gain" data-zh="节省步数">Saved</button><button data-m="reg" data-zh="寄存器">Registers</button></div>
 <input id="search" type="search" placeholder="ID, range or owner" aria-label="ID, range or owner">
 <select id="sort" aria-label="Sort">
-<option value="id" data-zh="按题号排序">Puzzle ID</option>
-<option value="cost" data-zh="步数最多">Highest score</option>
-<option value="save" data-zh="节省最多">Most saved</option>
-<option value="peak" data-zh="寄存器峰值最高">Peak registers</option>
-<option value="ratio" data-zh="平均每个目标的步数">Steps per target</option>
+<option value="id" data-zh="题号升序">Puzzle ID</option>
+<option value="cost" data-zh="步数降序">Highest score</option>
+<option value="save" data-zh="节省步数降序">Most saved</option>
+<option value="peak" data-zh="寄存器峰值降序">Peak registers</option>
+<option value="ratio" data-zh="每个目标的平均步数">Steps per target</option>
 </select>
 <select id="filter" aria-label="Filter">
 <option value="" data-zh="全部题目">All puzzles</option>
-<option value="win" data-zh="有改进">Improved</option>
-<option value="same" data-zh="未变化">Unchanged</option>
-<option value="high" data-zh="200+ 步">200+ steps</option>
-<option value="full" data-zh="48 个寄存器">48 registers</option>
+<option value="win" data-zh="步数减少">Improved</option>
+<option value="same" data-zh="步数不变">Unchanged</option>
+<option value="high" data-zh="至少 200 步">200+ steps</option>
+<option value="full" data-zh="寄存器已用满">48 registers</option>
 </select>
 <button id="clear" data-zh="重置">Reset</button>
-<div class="row right compare"><label><span data-zh="↓ 对比版本">↓ Improved since</span> <select id="compare" aria-label="Compare version"></select></label><button id="dense">Compact</button><button id="table">List</button><button id="download" data-zh="导出 ↓">Export ↓</button></div>
+<div class="row right compare"><label><span data-zh="↓ 对比基准">↓ Improved since</span> <select id="compare" aria-label="Compare version"></select></label><button id="dense">Compact</button><button id="table">List</button><button id="download" data-zh="导出 ↓">Export ↓</button></div>
 </nav>
-<div id="grid"></div><div id="list" hidden></div><div class="empty" hidden id="empty" data-zh="未找到符合条件的题目">No puzzles match these filters.</div></section>
+<div id="grid"></div><div id="list" hidden></div><div class="empty" hidden id="empty" data-zh="没有匹配的题目">No puzzles match these filters.</div></section>
 <footer id="count"></footer></main>
 <aside id="hint" hidden></aside>
 <dialog id="detail" aria-labelledby="title"><div class="row"><h2 id="title"></h2><div class="right" id="dialogLang"></div><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button><button id="close" data-zh="关闭 ×">Close ×</button></div><div id="info"></div></dialog>
@@ -76,7 +171,8 @@ try{if(localStorage.getItem('santa-lang')==='zh')lang='zh'}catch{}
 const tr=(en,zh)=>lang==='zh'?zh:en;
 const stateText=r=>tr(...statuses[status(r)]);
 const stepLabel=n=>n+tr(n===1?' step':' steps',' 步');
-const targetLabel=n=>n+tr(n===1?' target':' targets',' 个目标');
+const targetLabel=n=>tr(n+(n===1?' target':' targets'),'目标数 '+n);
+const targetIcon='<svg aria-hidden="true" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="8" r="7"/><circle cx="8" cy="8" r="4"/><circle cx="8" cy="8" r="1" fill="currentColor"/></svg>';
 const headers=(en,zh)=>tr(en,zh).split('|').map(v=>'<th>'+v+'</th>').join('');
 const errorMessage=()=>tr('Could not open this snapshot. Try the latest private team link.','解锁失败，请从私有仓库获取最新入口。');
 for(const [key,[en,zh]] of Object.entries(statuses)){
@@ -85,8 +181,8 @@ for(const [key,[en,zh]] of Object.entries(statuses)){
 $('dialogLang').append(document.querySelector('header .language').cloneNode(true));
 const labels=Array.from(document.querySelectorAll('[data-zh]'),node=>[node,node.textContent]);
 function viewLabels(){
- $('dense').textContent=document.body.classList.contains('dense')?tr('Standard','标准视图'):tr('Compact','紧凑视图');
- $('table').textContent=table?tr('Grid','热图'):tr('List','列表');
+ $('dense').textContent=document.body.classList.contains('dense')?tr('Standard','标准'):tr('Compact','紧凑');
+ $('table').textContent=table?tr('Grid','网格'):tr('List','列表');
 }
 function setLanguage(next){
  lang=next;
@@ -94,7 +190,7 @@ function setLanguage(next){
  for(const [node,en] of labels)node.textContent=tr(en,node.dataset.zh);
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
  document.querySelectorAll('.language').forEach(el=>el.setAttribute('aria-label',tr('Language','语言')));
- const aria={key:['Team key','团队密钥'],search:['ID, range or owner','题号、区间或负责人'],sort:['Sort','排序'],filter:['Filter','筛选'],compare:['Compare version','对比版本'],prev:['Previous','上一题'],next:['Next','下一题']};
+ const aria={key:['Team key','团队密钥'],search:['ID, range or owner','题号、范围或负责人'],sort:['Sort','排序'],filter:['Filter','筛选'],compare:['Compare version','对比版本'],prev:['Previous','上一题'],next:['Next','下一题']};
  for(const [key,names] of Object.entries(aria)){
   const el=$(key);el.setAttribute('aria-label',tr(...names));
   if(el.tagName==='INPUT')el.placeholder=tr(...names);
@@ -126,11 +222,32 @@ function start(d){
  $('compare').value=ref;draw();
  let row=rows.find(r=>r.id===new URLSearchParams(location.search).get('id'));if(row)openRow(row);
 }
+// Group updates by calendar day in Beijing. Keep every score visible, even for same-day runs.
+const dayKey=iso=>new Date(Date.parse(iso)+8*3600000).toISOString().slice(0,10);
+const shortDate=key=>key.slice(5).replace('-','/');
 function chart(values,w,h){
- const hi=Math.max(...values),lo=Math.min(...values),toX=i=>14+(w-42)*i/Math.max(1,values.length-1);
+ const hi=Math.max(...values),lo=Math.min(...values),base=h-18;
+ const days=versions.map(v=>dayKey(v.recorded)),groups=[];
+ days.forEach((day,i)=>{
+  if(last(groups)?.day===day)last(groups).end=i;
+  else groups.push({day,start:i,end:i});
+ });
+ const left=22,right=w-22,span=right-left;
+ const toX=i=>values.length===1?w/2:left+span*i/(values.length-1);
  const pts=values.map((v,i)=>[toX(i),hi===lo?h/2:15+(h-44)*(v-lo)/(hi-lo)]);
- const tail=last(pts),base=h-18;
- return '<svg role="img" aria-label="'+tr('Score history','历史步数')+'" viewBox="0 0 '+w+' '+h+'" style="height:'+h+'px;max-height:100%" preserveAspectRatio="none"><path stroke="#e5e5e3" d="M10 15H'+(w-18)+'M10 '+(h-29)+'H'+(w-18)+'"/><path fill="#e6eef8" d="M14 '+base+' L'+pts.join(' L')+' L'+tail[0]+' '+base+'Z"/><polyline stroke="#297bdb" stroke-width="2" fill="none" points="'+pts.join(' ')+'"/>'+pts.map(([x,y],i)=>'<circle cx="'+x+'" cy="'+y+'" r="'+(i===pts.length-1?5:3.5)+'" fill="#287be0" stroke="#fff" stroke-width="2"><title>V'+(i+1)+' · '+fmt(values[i])+'</title></circle>').join('')+'<g fill="#797872" font-size="11"><text x="12" y="'+(h-3)+'">V1</text><text x="'+(w-16)+'" text-anchor="end" y="'+(h-3)+'">V'+values.length+'</text><text x="12" y="11">'+fmt(lo)+'</text>'+(hi===lo?'':'<text x="12" y="'+(h-38)+'" stroke="#fff" stroke-width="3" paint-order="stroke">'+fmt(hi)+'</text>')+'</g></svg>';
+ const ticks=groups.map(g=>({day:g.day,x:toX((g.start+g.end)/2)}));
+ let prev=-Infinity;
+ const labels=ticks.filter((tick,i)=>{
+  if(i>0&&i<ticks.length-1&&(tick.x-prev<52||last(ticks).x-tick.x<52))return false;
+  prev=tick.x;return true;
+ }).map(t=>'<text x="'+t.x+'" y="'+(h-3)+'" text-anchor="middle">'+shortDate(t.day)+'</text>').join('');
+ const dots=pts.map(([x,y],i)=>'<circle cx="'+x+'" cy="'+y+'" r="'+(i===pts.length-1?5:3.5)+'" fill="#287be0" stroke="#fff" stroke-width="2"><title>'+shortDate(days[i])+' · '+fmt(values[i])+'</title></circle>').join('');
+ return '<svg role="img" aria-label="'+tr('Score history','步数走势')+'" viewBox="0 0 '+w+' '+h+'" style="height:'+h+'px;max-height:100%" preserveAspectRatio="none">'+
+  '<path stroke="#e5e5e3" d="M10 15H'+(w-12)+'M10 '+(h-29)+'H'+(w-12)+'"/>'+
+  '<path fill="#e6eef8" d="M'+pts[0][0]+' '+base+' L'+pts.join(' L')+' L'+last(pts)[0]+' '+base+'Z"/>'+
+  '<polyline stroke="#297bdb" stroke-width="2" fill="none" points="'+pts.join(' ')+'"/>'+dots+
+  '<g fill="#797872" font-size="11">'+labels+'<text x="12" y="11">'+fmt(lo)+'</text>'+
+  (hi===lo?'':'<text x="12" y="'+(h-38)+'" stroke="#fff" stroke-width="3" paint-order="stroke">'+fmt(hi)+'</text>')+'</g></svg>';
 }
 function stats(){
  const width=innerWidth<=520?innerWidth-44:Math.max(255,Math.floor(innerWidth/2-84));
@@ -154,9 +271,9 @@ function draw(){
  let intensity=mode==='gain'?Math.min(1,Math.log1p(value)/Math.log1p(gainMax)):mode==='reg'?value/48:Math.min(1,value/265);
  const stops=[[220,237,255],[140,191,255],[76,149,235],[43,117,207],[25,83,160],[11,52,100]];
  let p=intensity*4.999,j=Math.floor(p),rgb=stops[j].map((c,k)=>Math.round(c+(stops[j+1][k]-c)*(p-j)));
- return '<button class="cell" data-i="'+i+'" aria-label="'+r.id+', '+stepLabel(total(r))+'" style="--bg:rgb('+rgb+');--fg:'+(intensity>.47?'white':'#0b1c30')+'">'+(gain(r)?'<i>↓</i>':'')+(status(r)!=='open'?'<i class="warn">!</i>':'')+'<span>'+num(r)+'</span><small>'+targetLabel(r.nt)+'</small><b>'+value+'</b></button>';
+ return '<button class="cell" data-i="'+i+'" aria-label="'+r.id+', '+stepLabel(total(r))+', '+targetLabel(r.nt)+'" style="--bg:rgb('+rgb+');--fg:'+(intensity>.47?'white':'#0b1c30')+'">'+(gain(r)?'<i>↓</i>':'')+(status(r)!=='open'?'<i class="warn">!</i>':'')+'<span>'+num(r)+'</span><small>'+tr(targetLabel(r.nt),targetIcon+r.nt)+'</small><b>'+value+'</b></button>';
  }).join('');
- $('list').innerHTML=table?'<table><thead><tr>'+headers('Puzzle|Score|Saved|Registers|Targets|Steps / target|Version|Status|Owner','题号|步数|节省步数|寄存器峰值|目标数|步数 / 目标|版本|状态|负责人')+'</tr></thead><tbody>'+shown.map((r,i)=>'<tr data-i="'+i+'"><td><button>'+r.id+'</button></td><td>'+total(r)+'</td><td>'+gain(r)+'</td><td>'+r.reg+'</td><td>'+r.nt+'</td><td>'+(total(r)/r.nt).toFixed(2)+'</td><td>V'+(r.rev+1)+'</td><td>'+stateText(r)+'</td><td>'+escapeText(r.task.owner||'—')+'</td></tr>').join('')+'</tbody></table>':'';
+ $('list').innerHTML=table?'<table><thead><tr>'+headers('Puzzle|Score|Saved|Registers|Targets|Steps / target|Version|Status|Owner','题号|步数|节省步数|寄存器峰值|目标数|每个目标的平均步数|版本|状态|负责人')+'</tr></thead><tbody>'+shown.map((r,i)=>'<tr data-i="'+i+'"><td><button>'+r.id+'</button></td><td>'+total(r)+'</td><td>'+gain(r)+'</td><td>'+r.reg+'</td><td>'+r.nt+'</td><td>'+(total(r)/r.nt).toFixed(2)+'</td><td>V'+(r.rev+1)+'</td><td>'+stateText(r)+'</td><td>'+escapeText(r.task.owner||'—')+'</td></tr>').join('')+'</tbody></table>':'';
 }
 function solution(r){
  if(!r.trace){
@@ -172,9 +289,9 @@ function solution(r){
 function historyPane(r){
  const prog=solution(r);
  const counts=['+','-','*','/'].map(op=>prog.filter(t=>t.op===op).length);
- return '<div class="two"><div><h3>'+tr('Score progress','步数变化')+'</h3>'+chart(r.hist,344,108)+'</div><div><h3>'+tr('Versions','历史版本')+'</h3><div class="scroll short"><table><thead><tr>'+headers('Version|Score|Saved|Source','版本|步数|节省步数|来源')+'</tr></thead><tbody>'+
+ return '<div class="two"><div><h3>'+tr('Score progress','步数走势')+'</h3>'+chart(r.hist,344,108)+'</div><div><h3>'+tr('Versions','历史版本')+'</h3><div class="scroll short"><table><thead><tr>'+headers('Version|Score|Saved|Source','版本|步数|节省步数|来源')+'</tr></thead><tbody>'+
  r.hist.map((n,i)=>{let j=i;while(j>0&&r.hist[j-1]===n)j--;return '<tr class="'+(i===r.hist.length-1?'best':'')+'"><td>'+(i===r.hist.length-1?'● ':'')+'V'+(i+1)+'</td><td>'+n+'</td><td>'+(i?r.hist[i-1]-n:'—')+'</td><td>'+escapeText(versions[j].source)+'</td></tr>'}).reverse().join('')+'</tbody></table></div></div></div>'+
- '<h3>'+tr('Current solution','当前解法')+'</h3><div class="metrics">'+targetLabel(r.nt)+' · '+r.reg+' / 48 '+tr('peak registers','寄存器峰值')+' · '+tr(['Add','Subtract','Multiply','Divide'],['加法','减法','乘法','除法']).map((a,i)=>a+' '+counts[i]).join(' · ')+'</div>'+
+ '<h3>'+tr('Current solution','当前解法')+'</h3><div class="metrics">'+targetLabel(r.nt)+' · '+tr(r.reg+' / 48 peak registers','寄存器峰值 '+r.reg+' / 48')+' · '+tr(['Add','Subtract','Multiply','Divide'],['加法','减法','乘法','除法']).map((a,i)=>a+' '+counts[i]).join(' · ')+'</div>'+
  '<div class="bar">'+counts.map((n,i)=>'<div style="flex:'+n+';background:'+['#1458a2','#4391e8','#83bcfa','#c9e1fb'][i]+'"></div>').join('')+'</div>';
 }
 function programTable(r,preview){
@@ -193,7 +310,7 @@ function openRow(r){
  selected=r;hideTip();$('title').textContent=title(r);
  const url='https://github.com/haoxuanjng-lang/Santa-2026-colab';
  const link=url+'/issues/new?title='+encodeURIComponent('['+r.id+'] Optimization')+'&body='+encodeURIComponent('Current score: '+total(r)+' steps. Peak registers: '+r.reg+'.\nOwner:\nMethod:\nValidation:\nCandidate:');
- $('info').innerHTML=historyPane(r)+programTable(r,false)+'<div class="row" style="margin-top:8px"><small>'+tr('Green rows reach a new target.','绿色行表示首次得到目标值。')+'</small><button class="right" id="single">'+tr('Export program CSV','导出单题 CSV')+'</button></div>'+
+ $('info').innerHTML=historyPane(r)+programTable(r,false)+'<div class="row" style="margin-top:8px"><small>'+tr('Green rows reach a new target.','首次算出目标值的步骤已标绿。')+'</small><button class="right" id="single">'+tr('Export program CSV','导出单题 CSV')+'</button></div>'+
  '<h3>'+tr('Collaboration','团队协作')+'</h3><div class="row"><b>'+stateText(r)+'</b><span>'+escapeText(r.task.owner||tr('Unassigned','未分配'))+'</span><a class="right" target="_blank" rel="noopener" href="'+url+'/issues?q='+r.id+'">'+tr('View issues ↗','查看任务 ↗')+'</a><a target="_blank" rel="noopener" href="'+link+'">'+tr('New issue ↗','新建任务 ↗')+'</a></div>'+
  (r.task.note?'<p class="note">'+escapeText(tr(r.task.note,r.task.note_zh||r.task.note))+'</p>':'')+
  '<h3>'+tr('Starting values','初始值')+'　<small>'+tr('Limit','数值上限')+' '+r.limit+'</small></h3><div class="chips">'+r.start.map(x=>'<span>'+x+'</span>').join('')+'</div><h3>'+tr('Targets','目标值')+'</h3><div class="chips">'+r.targets.map(x=>'<span>'+x+'</span>').join('')+'</div>';
@@ -207,7 +324,7 @@ function preview(e){
  if(active===el)return;hideTip();active=el;
  delay=setTimeout(()=>{
  const r=shown[el.dataset.i],tip=$('hint'),rect=el.getBoundingClientRect();
- tip.innerHTML='<h2>'+title(r)+'</h2>'+historyPane(r)+programTable(r,true)+'<small>'+stateText(r)+' · '+tr('View all '+stepLabel(total(r)),'查看全部 '+stepLabel(total(r)))+'</small>';
+ tip.innerHTML='<h2>'+title(r)+'</h2>'+historyPane(r)+programTable(r,true)+'<small>'+stateText(r)+' · '+tr('View all '+stepLabel(total(r)),'点击查看完整解法')+'</small>';
  tip.hidden=false;
  const w=tip.offsetWidth,h=tip.offsetHeight;
  let x=rect.right+12;if(x+w>innerWidth-14)x=rect.left-w-12;
